@@ -12,7 +12,7 @@ Ez az összes kör 43.33%-a.
 """
 
 def gyors_kor(korido):
-    if korido < 105:
+    if korido > 105:
         return True
     else:
         return False
